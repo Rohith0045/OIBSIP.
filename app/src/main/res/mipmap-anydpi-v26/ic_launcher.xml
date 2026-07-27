@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/btn_equals_bg" />
+    <foreground>
+        <inset
+            android:inset="25%"
+            android:drawable="@drawable/bg_button_equals" />
+    </foreground>
+</adaptive-icon>

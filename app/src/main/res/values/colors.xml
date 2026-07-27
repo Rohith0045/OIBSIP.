@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Dark Aesthetic Palette -->
+    <color name="bg_main">#0D0E15</color>
+    <color name="bg_card">#171925</color>
+    <color name="bg_card_border">#2A2D3F</color>
+    
+    <!-- Text Colors -->
+    <color name="text_expression">#8E94B2</color>
+    <color name="text_result">#FFFFFF</color>
+    <color name="text_error">#FF5252</color>
+    
+    <!-- Button Backgrounds -->
+    <color name="btn_number_bg">#1E2230</color>
+    <color name="btn_number_text">#F0F3FF</color>
+    
+    <color name="btn_action_bg">#2A2E42</color>
+    <color name="btn_action_text">#6C8BFF</color>
+    <color name="btn_clear_text">#FF6B6B</color>
+    
+    <color name="btn_operator_bg">#312642</color>
+    <color name="btn_operator_text">#BB86FC</color>
+    
+    <color name="btn_equals_bg">#6200EE</color>
+    <color name="btn_equals_text">#FFFFFF</color>
+
+    <!-- Ripple Colors -->
+    <color name="ripple_light">#33FFFFFF</color>
+    <color name="ripple_dark">#1AFFFFFF</color>
+</resources>
