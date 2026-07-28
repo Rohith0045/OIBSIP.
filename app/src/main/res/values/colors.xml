@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Brand Colors -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6C5CE7</color>
+    <color name="purple_700">#4834D4</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#00CEC9</color>
+    
+    <!-- Theme Palette -->
+    <color name="bg_dark">#121420</color>
+    <color name="card_bg">#1B1E31</color>
+    <color name="card_stroke">#2D3250</color>
+    <color name="card_highlight">#252945</color>
+    
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A0A5C0</color>
+    <color name="text_muted">#6C7293</color>
+    
+    <!-- Interactive Option Feedback Colors -->
+    <color name="option_default_bg">#1B1E31</color>
+    <color name="option_default_stroke">#2D3250</color>
+    <color name="option_default_text">#FFFFFF</color>
+
+    <color name="option_selected_bg">#252945</color>
+    <color name="option_selected_stroke">#6C5CE7</color>
+
+    <color name="correct_green">#2ECC71</color>
+    <color name="correct_green_bg">#1A3D2F</color>
+    <color name="correct_green_stroke">#2ECC71</color>
+
+    <color name="wrong_red">#FF7675</color>
+    <color name="wrong_red_bg">#3D1E24</color>
+    <color name="wrong_red_stroke">#FF7675</color>
+
+    <color name="gold_star">#FDCB6E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Brain Spark Quiz</string>
+    <string name="welcome_title">Test Your Knowledge!</string>
+    <string name="welcome_subtitle">Challenge yourself with 10 random trivia questions from science, history, tech &amp; general knowledge.</string>
+    <string name="enter_name_hint">Enter your name</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="question_counter">Question %1$d of %2$d</string>
+    <string name="score_format">Score: %1$d</string>
+    <string name="next_question">Next Question</string>
+    <string name="submit_quiz">Submit &amp; See Results</string>
+    <string name="quiz_completed">Quiz Completed!</string>
+    <string name="congratulations">Great Effort, %1$s!</string>
+    <string name="final_score">Final Score: %1$d / %2$d</string>
+    <string name="correct_answers">Correct: %1$d</string>
+    <string name="incorrect_answers">Incorrect: %1$d</string>
+    <string name="accuracy_format">Accuracy: %1$d%%</string>
+    <string name="restart_quiz">Play Again</string>
+    <string name="home">Main Menu</string>
+    <string name="please_enter_name">Please enter your name to start!</string>
+    <string name="please_select_option">Please select an answer option first!</string>
+</resources>
