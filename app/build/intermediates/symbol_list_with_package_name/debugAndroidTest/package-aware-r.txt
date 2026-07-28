@@ -1,3 +1,0 @@
-com.example.stopwatch.test
-style WhiteBackgroundDialogTheme
-style WhiteBackgroundTheme
