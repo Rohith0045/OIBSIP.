@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand & Theme Colors -->
+    <color name="bg_dark">#0D1117</color>
+    <color name="surface_dark">#161B22</color>
+    <color name="surface_card">#21262D</color>
+    <color name="border_subtle">#30363D</color>
+
+    <!-- Accent & Status Colors -->
+    <color name="neon_green">#00E676</color>
+    <color name="neon_green_disabled">#1A3D2A</color>
+    <color name="coral_red">#FF5252</color>
+    <color name="coral_red_disabled">#402020</color>
+    <color name="electric_blue">#448AFF</color>
+    <color name="electric_blue_disabled">#1D2D44</color>
+    <color name="amber_warning">#FFAB00</color>
+
+    <!-- Control Button Backgrounds -->
+    <color name="btn_reset_bg">#21262D</color>
+    <color name="btn_reset_stroke">#30363D</color>
+    <color name="btn_reset_text">#C9D1D9</color>
+    <color name="btn_reset_disabled_text">#484F58</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="text_disabled">#484F58</color>
+
+    <!-- System -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

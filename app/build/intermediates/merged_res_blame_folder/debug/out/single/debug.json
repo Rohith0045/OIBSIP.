@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_btn_lap_bg.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\btn_lap_bg.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_ic_play.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\ic_play.xml"
+    },
+    {
+        "merged": "com.example.stopwatch.app-merged_res-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.stopwatch.app-main-34:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_bg_status_chip.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\bg_status_chip.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_btn_pause_bg.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\btn_pause_bg.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\layout_item_lap.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\layout\\item_lap.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\xml_backup_rules.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_btn_start_bg.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\btn_start_bg.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_bg_timer_ring.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\bg_timer_ring.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_ic_refresh.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\ic_refresh.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\xml_data_extraction_rules.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_ic_pause.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\ic_pause.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\layout_activity_main.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_bg_timer_circle.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\bg_timer_circle.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_ic_timer.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\ic_timer.xml"
+    },
+    {
+        "merged": "com.example.stopwatch.app-merged_res-32:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.stopwatch.app-main-34:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_btn_reset_bg.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\btn_reset_bg.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_bg_card_rounded.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\bg_card_rounded.xml"
+    },
+    {
+        "merged": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-merged_res-32:\\drawable_ic_flag.xml.flat",
+        "source": "D:\\gradle_home\\daemon\\8.4\\com.example.stopwatch.app-main-34:\\drawable\\ic_flag.xml"
+    }
+]

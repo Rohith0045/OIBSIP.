@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amber_warning">#FFAB00</color>
+    <color name="bg_dark">#0D1117</color>
+    <color name="black">#000000</color>
+    <color name="border_subtle">#30363D</color>
+    <color name="btn_reset_bg">#21262D</color>
+    <color name="btn_reset_disabled_text">#484F58</color>
+    <color name="btn_reset_stroke">#30363D</color>
+    <color name="btn_reset_text">#C9D1D9</color>
+    <color name="coral_red">#FF5252</color>
+    <color name="coral_red_disabled">#402020</color>
+    <color name="electric_blue">#448AFF</color>
+    <color name="electric_blue_disabled">#1D2D44</color>
+    <color name="neon_green">#00E676</color>
+    <color name="neon_green_disabled">#1A3D2A</color>
+    <color name="surface_card">#21262D</color>
+    <color name="surface_dark">#161B22</color>
+    <color name="text_disabled">#484F58</color>
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Stopwatch</string>
+    <string name="btn_lap">Lap</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="default_milliseconds">00</string>
+    <string name="default_time">00:00.00</string>
+    <string name="lap_header">Lap #</string>
+    <string name="laps_title">Laps Recorded</string>
+    <string name="no_laps">No laps recorded yet</string>
+    <string name="split_header">Overall Time</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_ready">READY</string>
+    <string name="status_running">RUNNING</string>
+    <style name="Theme.StopwatchApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/neon_green</item>
+        <item name="colorPrimaryVariant">@color/neon_green</item>
+        <item name="colorOnPrimary">@color/black</item>
+        
+        <item name="colorSecondary">@color/electric_blue</item>
+        <item name="colorSecondaryVariant">@color/electric_blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <item name="android:windowBackground">@color/bg_dark</item>
+    </style>
+</resources>
